@@ -8,7 +8,6 @@ import {
   Contact,
   Experience,
   WorkProcess,
-  GitHub,
   Hero,
   Navbar,
   Tech,
@@ -60,7 +59,6 @@ const App = () => {
                 <Works />
               </div>
             </div>
-            <GitHub />
             <div className="relative z-0">
               <Contact />
               <StarsCanvas />

@@ -63,8 +63,8 @@ export const config: TConfig = {
     fr: {
       hero: {
         p: [
-          "Je conçois des Logiciels, des interfaces",
-          "utilisateur et des applications web",
+          "Je développe des logiciels métier, des ERP",
+          "et des applications connectées au matériel",
         ],
       },
       sections: {
@@ -72,7 +72,7 @@ export const config: TConfig = {
           p: "Introduction",
           h2: "Aperçu.",
           content:
-            "Développeuse Full Stack avec expérience en TypeScript/JavaScript et expertise React, Next.js, Electron,Django,Frappe ,Node.js et Express.js.Je collabore avec les clients pour créer des solutions efficaces et ergonomiques.",
+            "Ingénieure en informatique avec 4 ans d’expérience dans le développement de logiciels métier : ERP (ERPNext, Frappe, Django), pointage biométrique et par caméras, distribution avec application mobile, laboratoire connecté aux balances, pont-bascule. Je travaille en Python et JavaScript (React, Node.js, Electron), sur le web, le desktop et le mobile, et je relie les logiciels au matériel du terrain.",
         },
         experience: {
           p: "Ce que j'ai fait jusqu'à présent",
@@ -86,7 +86,7 @@ export const config: TConfig = {
           p: "Mes projets",
           h2: "Projets.",
           content:
-            "Sélection de projets illustrant mes compétences. Chaque carte inclut une description, des technologies et des liens.",
+            "Des logiciels utilisés en entreprise. Le code appartient aux clients, donc chaque carte présente le projet, sa capture et les technologies utilisées.",
         },
         contact: {
           p: "Me contacter",
@@ -113,7 +113,7 @@ export const config: TConfig = {
   },
   hero: {
     name: "KERROUMI  fatima zohra",
-    p: ["I develop , user", "interfaces and web applications"],
+    p: ["I build business software, ERP", "and hardware-connected applications"],
   },
   contact: {
     p: "Get in touch",
@@ -134,11 +134,12 @@ export const config: TConfig = {
     about: {
       p: "Introduction",
       h2: "Overview.",
-      content: `I'm a skilled software developer with experience in TypeScript and
-      JavaScript, and expertise in frameworks like React, Node.js, and
-      Three.js. I'm a quick learner and collaborate closely with clients to
-      create efficient, scalable, and user-friendly solutions that solve
-      real-world problems. Let's work together to bring your ideas to life!`,
+      content: `Computer engineer with 4 years of experience building business
+      software: ERP (ERPNext, Frappe, Django), biometric and camera-based
+      attendance, a distribution solution with its mobile app, a laboratory
+      application connected to weighing scales, and a weighbridge integration.
+      I work with Python and JavaScript (React, Node.js, Electron) across web,
+      desktop and mobile, and I connect software to real-world hardware.`,
     },
     experience: {
       p: "What I have done so far",
@@ -151,11 +152,8 @@ export const config: TConfig = {
     works: {
       p: "My work",
       h2: "Projects.",
-      content: `Following projects showcases my skills and experience through
-    real-world examples of my work. Each project is briefly described with
-    links to code repositories and live demos in it. It reflects my
-    ability to solve complex problems, work with different technologies,
-    and manage projects effectively.`,
+      content: `Software used by real companies. The code belongs to the clients,
+    so each card shows the project, a screenshot and the technologies used.`,
     },
   },
 };

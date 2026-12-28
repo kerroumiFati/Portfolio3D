@@ -50,8 +50,18 @@ export const resume: TResume = {
     },
     experiences: [
       {
+        titre: "Développeuse Full-Stack & ERP | KB Développement",
+        periode: "Juin 2025 - Aujourd'hui",
+        details: [
+          "Application Windows de pointage connectée aux pointeuses biométriques (ZKTeco, Suprema), synchronisée avec ERPNext et la paie",
+          "Pointage par caméras IP — Python, OpenCV, OpenVINO, Flask ; tout sur place",
+          "Module RH complet et personnalisation ERPNext/Frappe",
+          "Solution de distribution avec application mobile terrain, pont-bascule",
+        ],
+      },
+      {
         titre: "Développeuse Full Stack | Alfec",
-        periode: "2023",
+        periode: "Juin 2023 - Juin 2025",
         details: [
           "Application ERP Enterprise — Python/Django, Tailwind CSS; gestion des processus métier et interface responsive",
           "Système de Gestion Laboratoire Kerux — React, Electron, Express, PostgreSQL; intégration balances, reçus automatiques, upload de documents",
@@ -72,7 +82,7 @@ export const resume: TResume = {
       },
       {
         titre: "Professeure d'Informatique | Collège",
-        periode: "Janvier 2023 - Juillet 2023",
+        periode: "Janvier 2023 - Juin 2023",
         details: [
           "Enseignement des fondamentaux informatiques",
           "Préparation de cours et évaluation des élèves",
@@ -88,7 +98,7 @@ export const resume: TResume = {
         ],
       },
     ],
-    formation: ["À compléter avec vos diplômes et formations"],
+    formation: ["Master 2 — Réseaux et systèmes d'information distribués, USTO-MB (Oran)", "Licence informatique — Ingénierie des systèmes, USTO-MB (Oran)"],
     langues: ["Arabe (langue maternelle)", "Anglais (C1)", "Français (B2, TCF SO)"],
     qualites: ["Communication", "Adaptabilité", "Professionnalisme", "Leadership"],
     interets: ["Veille technologique et nouvelles technologies", "Enseignement et formation", "Contribution open source"],
@@ -114,8 +124,18 @@ export const resume: TResume = {
     },
     experiences: [
       {
+        titre: "Full-Stack & ERP Developer | KB Développement",
+        periode: "June 2025 - Present",
+        details: [
+          "Windows attendance app connected to biometric time clocks (ZKTeco, Suprema), synced with ERPNext and payroll",
+          "Camera-based attendance on IP cameras — Python, OpenCV, OpenVINO, Flask; fully on-premise",
+          "Complete HR module and ERPNext/Frappe customization",
+          "Distribution solution with field mobile app, weighbridge integration",
+        ],
+      },
+      {
         titre: "Full Stack Developer | Alfec",
-        periode: "2023",
+        periode: "June 2023 - June 2025",
         details: [
           "ERP Enterprise — Python/Django, Tailwind CSS; business process management and responsive UI",
           "Kerux Lab Management — React, Electron, Express, PostgreSQL; scale integration, auto receipts, document upload",
@@ -136,7 +156,7 @@ export const resume: TResume = {
       },
       {
         titre: "Computer Science Teacher | Middle School",
-        periode: "Jan 2023 - Jul 2023",
+        periode: "Jan 2023 - Jun 2023",
         details: [
           "Fundamentals teaching",
           "Course preparation and evaluation",
@@ -152,7 +172,7 @@ export const resume: TResume = {
         ],
       },
     ],
-    formation: ["To be completed with degrees and training"],
+    formation: ["Master's degree — Networks and Distributed Information Systems, USTO-MB (Oran)", "Bachelor's degree in Computer Science — Systems Engineering, USTO-MB (Oran)"],
     langues: ["Arabic (native)", "English (C1)", "French (B2, TCF SO)"],
     qualites: ["Communication", "Adaptability", "Professionalism", "Leadership"],
     interets: ["Tech watch and new technologies", "Teaching and training", "Open source contribution"],

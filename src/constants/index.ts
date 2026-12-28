@@ -24,11 +24,8 @@ import {
   git,
   figma,
   docker,
-  meta,
-  starbucks,
-  tesla,
-  shopify,
   FoodLab,
+  Pointage,
   Vitrine,
   LGDistr,
   ERPNext,
@@ -129,115 +126,83 @@ const technologies: TTechnology[] = [
   },
 ];
 
+// Same jobs and dates as the LinkedIn profile, most recent first.
 export const experiencesEn: TExperience[] = [
   {
-    title: "React.js Developer",
-    companyName: "Starbucks",
-    icon: starbucks,
-    iconBg: "#26474E",
-    date: "March 2020 - April 2021",
-    points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-    ],
-  },
-  {
-    title: "React Native Developer",
-    companyName: "Tesla",
-    icon: tesla,
+    title: "Full-Stack & ERP Developer",
+    companyName: "KB Développement · Oran",
+    icon: web,
     iconBg: "#77021D",
-    date: "Jan 2021 - Feb 2022",
+    date: "June 2025 - Present",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Windows attendance application (Python, PyQt5, SQLAlchemy) connected to biometric time clocks (ZKTeco, Suprema BioStar 2), synchronized with ERPNext and payroll software (HFSQL via ODBC)",
+      "Camera-based attendance system: recognizes employees on existing IP cameras (Python, OpenCV, OpenVINO, Flask), fully on-premise",
+      "Complete HR module and ERPNext/Frappe customization: purchasing, inventory, logistics, HR, finance and sales",
+      "Distribution solution with a mobile app for field sales teams, synced with the ERP",
+      "Weighbridge integration",
     ],
   },
   {
-    title: "Web Developer",
-    companyName: "Shopify",
-    icon: shopify,
+    title: "Full-Stack Engineer",
+    companyName: "ALFEC · Oran",
+    icon: backend,
     iconBg: "#26474E",
-    date: "Jan 2022 - Jan 2023",
+    date: "June 2023 - June 2025",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Laboratory management application for food products (React, Electron, Node.js, Express, PostgreSQL)",
+      "Weighing modules reading weight directly from scales over the serial port",
+      "Receipt generation, document scanning and storage, integration with cash register and sales systems",
+      "Web ERP (Python, Django, Tailwind CSS) for the Technical, Estimation and Finance departments",
     ],
   },
   {
-    title: "Full stack Developer",
-    companyName: "Meta",
-    icon: meta,
+    title: "Computer Science Teacher",
+    companyName: "Middle school",
+    icon: creator,
     iconBg: "#77021D",
-    date: "Jan 2023 - Present",
+    date: "Jan 2023 - June 2023",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Taught computer fundamentals, prepared lessons and evaluated students",
     ],
   },
 ];
 
 export const experiencesFr: TExperience[] = [
   {
-    title: "Développeuse logiciel & web ",
-    companyName: "Freelance / Projets personnels",
-    icon: starbucks,
-    iconBg: "#26474E",
-    date: "2020 -  Aujourd’hui",
-    points: [
-      "Développer et maintenir des applications web en utilisant React.js et d'autres technologies associées.",
-      "Collaborer avec des équipes pluridisciplinaires (designers, Product Managers, développeurs) pour créer des produits de haute qualité.",
-      "Mettre en œuvre des designs responsives et assurer la compatibilité inter-navigateurs.",
-      "Participer aux revues de code et fournir des retours constructifs aux autres développeurs.",
-    ],
-  },
-  {
-    title: "Développeuse Mobile",
-    companyName: "",
-    icon: tesla,
+    title: "Développeuse Full-Stack & ERP",
+    companyName: "KB Développement · Oran",
+    icon: web,
     iconBg: "#77021D",
-    date: "2021 - 2025",
+    date: "Juin 2025 - Aujourd’hui",
     points: [
-      "Développement d’applications mobiles cross‑platform avec React Native,et d'autres technologies associées  ",
-      "Incluant géolocalisation (GPS), notifications push, impression de reçus, scan de codes‑barres/QR et ",
-      "parcours d’achat en ligne complet (produits, panier, paiement)"
+      "Application Windows de pointage (Python, PyQt5, SQLAlchemy) connectée aux pointeuses biométriques (ZKTeco, Suprema BioStar 2), synchronisée avec ERPNext et le logiciel de paie (HFSQL via ODBC)",
+      "Pointage par caméras : reconnaissance des employés sur les caméras IP existantes (Python, OpenCV, OpenVINO, Flask), tout sur place, sans cloud",
+      "Module RH complet et personnalisation d’ERPNext/Frappe : achats, stock, logistique, RH, finance et ventes",
+      "Solution de distribution avec application mobile pour les équipes terrain, synchronisée avec l’ERP",
+      "Intégration d’un pont-bascule",
     ],
   },
   {
-    title: "Développeuse ERP",
-    companyName: "",
-    icon: shopify,
+    title: "Ingénieure Full-Stack",
+    companyName: "ALFEC · Oran",
+    icon: backend,
     iconBg: "#26474E",
-    date: "2023 – Aujourd’hui",
+    date: "Juin 2023 - Juin 2025",
     points: [
-      "Personnalisation d’ERPNext pour la gestion RH et paie : adaptation des doctypes, formulaires et rapports selon les besoins d’entreprises industrielles en Algérie",
-      "Développement de modules de gestion de stock et suivi des mouvements (entrées/sorties, inventaires, alertes) intégrés à des tableaux de bord clairs pour les responsables.",
-       "Conception d’un ERP personnalisé aligné sur les processus métier spécifiques, avec des fonctionnalités de gestion de stock, facturation, et suivi des livraisons.",
-      " Mise en place de l’import automatique de données via fichiers Excel pour alimenter produits, mouvements et données  ",
-      "Génération de documents PDF (factures, bons de commande, états récapitulatifs) directement depuis le système.",
-      "Implémentation de la traçabilité complète des opérations (historique des actions, journaux de modifications, suivi des statuts).",
-      "Configuration de notifications internes et de suivis par e‑mail pour les validations, retards, alertes de stock et échéances."
-
+      "Application de gestion de laboratoire pour produits alimentaires (React, Electron, Node.js, Express, PostgreSQL)",
+      "Modules de pesage : lecture du poids directement depuis les balances par port série",
+      "Génération de reçus, scan et stockage de documents, intégration avec la caisse et la gestion des ventes",
+      "ERP web (Python, Django, Tailwind CSS) pour les départements Technique, Estimation et Finance",
     ],
   },
   {
-    title: "Développeur Full Stack",
-    companyName: "",
-    icon: meta,
+    title: "Enseignante d’informatique",
+    companyName: "Collège",
+    icon: creator,
     iconBg: "#77021D",
-    date: "Jan 2023 - Présent",
+    date: "Janv. 2023 - Juin 2023",
     points: [
-      "Conception et développement d’applications web complètes avec Django, React.js et PostgreSQL, incluant des fonctionnalités de gestion de contenu, authentification, et tableaux de bord interactifs.",
-      "Mise en place d’interfaces modernes et responsive",
-      "Intégration de fonctionnalités avancées : Gestion des utilisateurs et rôles ,Génération de factures ,Notifications et suivi en temps réel",
-      "Développement d’applications desktop",
+      "Enseignement des fondamentaux de l’informatique, préparation des cours et évaluation des élèves",
     ],
   },
 ];
@@ -271,7 +236,19 @@ const testimonials: TTestimonial[] = [
 
 const projects: TProject[] = [
   {
-    name: "Inventory & Distribution ",
+    name: "Pointage – Camera attendance",
+    description:
+      "Recognizes employees directly on the company's existing IP cameras. No badge, no time clock, no cloud: everything runs on-site on one PC (8 cameras). Live view, corrections, reports and Excel exports.",
+    tags: [
+      { name: "Python", color: "blue-text-gradient" },
+      { name: "OpenCV", color: "green-text-gradient" },
+      { name: "OpenVINO", color: "pink-text-gradient" },
+      { name: "Flask", color: "blue-text-gradient" },
+    ],
+    image: Pointage,
+  },
+  {
+    name: "Inventory & Distribution",
     description:
       "Software for managing stock, distribution, users, barcode scanning, sales, purchases, orders, GPS tracking, notifications, invoicing, and delivery tracking.",
     tags: [
@@ -280,7 +257,7 @@ const projects: TProject[] = [
         color: "blue-text-gradient",
       },
       {
-        name: "mongodb",
+        name: "PostgreSQL",
         color: "green-text-gradient",
       },
       {
@@ -289,7 +266,6 @@ const projects: TProject[] = [
       },
     ],
     image: LGDistr,
-    sourceCodeLink: "https://github.com/",
   },
   {
     name: "Food Lab",
@@ -313,7 +289,6 @@ const projects: TProject[] = [
       },
     ],
     image: FoodLab,
-    sourceCodeLink: "https://github.com/",
   },
    {
     name: "Showcase Website",
@@ -334,7 +309,6 @@ const projects: TProject[] = [
       },
     ],
     image: Vitrine,
-    sourceCodeLink: "https://github.com/",
   },
   {
     name: "E-Commerce",
@@ -346,18 +320,17 @@ const projects: TProject[] = [
       { name: "Firebase", color: "pink-text-gradient" },
     ],
     image: EcommerceSite,
-    sourceCodeLink: "https://github.com/",
   },
   {
-    name: "ERP ",
+    name: "ERP",
     description:
       "ERPNext (open-source) module implementation and customization, including Purchasing, Sales, HR,Logistics, and Hospitality,to support business operations.",
     tags: [
       {
-        name: "Frappe ",
+        name: "Frappe",
         color: "blue-text-gradient",
       },{
-        name: "Boostrap",
+        name: "Bootstrap",
         color: "pink-text-gradient",
       },
       {
@@ -367,11 +340,22 @@ const projects: TProject[] = [
       
     ],
     image: ERPNext,
-    sourceCodeLink: "https://github.com/",
   },
 ];
 
 const projectsFr: TProject[] = [
+  {
+    name: "Pointage – Caméras",
+    description:
+      "Reconnaît les employés directement sur les caméras IP déjà installées. Pas de badge, pas de pointeuse, pas de cloud : tout tourne sur place sur un seul PC (8 caméras). Vue en direct, corrections, rapports et exports Excel.",
+    tags: [
+      { name: "Python", color: "blue-text-gradient" },
+      { name: "OpenCV", color: "green-text-gradient" },
+      { name: "OpenVINO", color: "pink-text-gradient" },
+      { name: "Flask", color: "blue-text-gradient" },
+    ],
+    image: Pointage,
+  },
   {
     name: "Inventaire & Distribution",
     description:
@@ -382,7 +366,6 @@ const projectsFr: TProject[] = [
       { name: "tailwind", color: "pink-text-gradient" },
     ],
     image: LGDistr,
-    sourceCodeLink: "https://github.com/",
   },
   {
     name: "Food Lab",
@@ -399,7 +382,6 @@ const projectsFr: TProject[] = [
       { name: "scss", color: "pink-text-gradient" },
     ],
     image: FoodLab,
-    sourceCodeLink: "https://github.com/",
   },
   {
     name: "Site vitrine",
@@ -411,7 +393,6 @@ const projectsFr: TProject[] = [
       { name: "scss", color: "pink-text-gradient" },
     ],
     image: Vitrine,
-    sourceCodeLink: "https://github.com/",
   },
   {
     name: "E-Commerce",
@@ -423,7 +404,6 @@ const projectsFr: TProject[] = [
       { name: "Firebase", color: "pink-text-gradient" },
     ],
     image: EcommerceSite,
-    sourceCodeLink: "https://github.com/",
   },
   {
     name: "ERP",
@@ -435,7 +415,6 @@ const projectsFr: TProject[] = [
       { name: "MariaDB", color: "green-text-gradient" },
     ],
     image: ERPNext,
-    sourceCodeLink: "https://github.com/",
   },
 ];
 

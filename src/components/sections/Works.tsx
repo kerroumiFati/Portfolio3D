@@ -34,18 +34,20 @@ const ProjectCard: React.FC<{ index: number } & TProject> = ({
               alt={name}
               className="h-full w-full rounded-2xl object-cover"
             />
-            <div className="card-img_hover absolute inset-0 m-3 flex justify-end">
-              <div
-                onClick={() => window.open(sourceCodeLink, "_blank")}
-                className="black-gradient flex h-10 w-10 cursor-pointer items-center justify-center rounded-full"
-              >
-                <img
-                  src={github}
-                  alt="github"
-                  className="h-1/2 w-1/2 object-contain"
-                />
+            {sourceCodeLink && (
+              <div className="card-img_hover absolute inset-0 m-3 flex justify-end">
+                <div
+                  onClick={() => window.open(sourceCodeLink, "_blank")}
+                  className="black-gradient flex h-10 w-10 cursor-pointer items-center justify-center rounded-full"
+                >
+                  <img
+                    src={github}
+                    alt="github"
+                    className="h-1/2 w-1/2 object-contain"
+                  />
+                </div>
               </div>
-            </div>
+            )}
           </div>
           <div className="mt-5">
             <h3 className="text-[18px] font-bold text-white whitespace-nowrap overflow-hidden text-ellipsis">{name}</h3>
@@ -92,7 +94,9 @@ const Works = () => {
           className="text-secondary mt-3 max-w-3xl text-[17px] leading-[30px] opacity-0"
           ref={useScrollReveal({ fromY: 20, duration: 0.8, once: true, start: "top 90%" }) as any}
         >
-          {config.sections.works.content}
+          {lang === "fr" && config.translations?.fr
+            ? config.translations.fr.sections.works.content
+            : config.sections.works.content}
         </p>
       </div>
 

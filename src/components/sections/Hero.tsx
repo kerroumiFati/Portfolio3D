@@ -1,11 +1,14 @@
 import { useEffect } from "react";
 import { styles } from "../../constants/styles";
 import { config } from "../../constants/config";
+import { useLang } from "../../context/lang";
 
 import { useLoopYoyo, initScrollWormTimeline, initPinnedWindmillTimeline, initDataSpeedParallax, initTypePhrases } from "../../utils/gsapHelpers";
 
 const Hero = () => {
   const dotRef = useLoopYoyo(24, 1.5);
+  const { lang } = useLang();
+  const isFr = lang === "fr";
 
   useEffect(() => {
     const tl1 = initScrollWormTimeline();
@@ -15,19 +18,19 @@ const Hero = () => {
 
     const phrases = [
       'Full‑stack developer',
-      'ERP',
-      'Logiciels',
-      'Sites web',
-      'Portfolio',
+      'ERPNext & Frappe',
+      'Hardware integration',
+      'Computer vision',
+      'Web, desktop & mobile',
     ];
     const phrasesFr = [
-      'Développeur Full‑stack',
-      'ERP',
-      'Logiciels',
-      'Sites web',
-      'Portfolio',
+      'Développeuse Full‑stack',
+      'ERPNext & Frappe',
+      'Intégration matériel',
+      'Vision par ordinateur',
+      'Web, desktop & mobile',
     ];
-    const currentPhrases = document.documentElement.lang === 'fr' ? phrasesFr : phrases;
+    const currentPhrases = isFr ? phrasesFr : phrases;
     const tlRoles = initTypePhrases('#hero-roles', currentPhrases, { interval: 2.0, typeSpeed: 0.6 });
 
     return () => {
@@ -36,7 +39,7 @@ const Hero = () => {
       try { cleanupParallax?.(); } catch {}
       try { (tlRoles as any)?.kill?.(); } catch {}
     };
-  }, []);
+  }, [isFr]);
 
   return (
     <section className={`relative mx-auto h-screen w-full`}>
@@ -51,14 +54,14 @@ const Hero = () => {
         <div className="flex flex-1 flex-row items-start justify-between">
           <div>
             <h1 className={`${styles.heroHeadText} text-white`}>
-              Hi, I'm <span id="hero-name" className="titre-degrade whitespace-nowrap">{config.hero.name}</span>
+              {isFr ? "Bonjour, je suis" : "Hi, I'm"} <span id="hero-name" className="titre-degrade whitespace-nowrap">{config.hero.name}</span>
             </h1>
             <p className={`${styles.heroSubText} text-white-100 mt-2`}>
-              {(config.translations?.fr && document.documentElement.lang === "fr"
+              {(config.translations?.fr && isFr
                 ? config.translations.fr.hero.p[0]
                 : config.hero.p[0])}
               <br className="hidden sm:block" />
-              {(config.translations?.fr && document.documentElement.lang === "fr"
+              {(config.translations?.fr && isFr
                 ? config.translations.fr.hero.p[1]
                 : config.hero.p[1])}
             </p>
