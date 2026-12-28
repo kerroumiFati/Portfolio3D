@@ -19,7 +19,7 @@ const ProjectCard: React.FC<{ index: number } & TProject> = ({
   sourceCodeLink,
 }) => {
   return (
-    <div>
+    <div className="w-[280px] shrink-0 sm:w-[300px]">
       <Tilt
         glareEnable
         tiltEnable
@@ -27,8 +27,9 @@ const ProjectCard: React.FC<{ index: number } & TProject> = ({
         tiltMaxAngleY={30}
         glareColor="#C71585"
       >
-        <div className="bg-tertiary w-full rounded-2xl p-5 sm:w-[300px]">
-          <div className="relative h-[230px] w-full">
+        {/* Fixed size so every card in the row has the same height */}
+        <div className="bg-tertiary flex h-[500px] w-full flex-col rounded-2xl p-5">
+          <div className="relative h-[230px] w-full shrink-0">
             <img
               src={image}
               alt={name}
@@ -51,9 +52,9 @@ const ProjectCard: React.FC<{ index: number } & TProject> = ({
           </div>
           <div className="mt-5">
             <h3 className="text-[18px] font-bold text-white whitespace-nowrap overflow-hidden text-ellipsis">{name}</h3>
-            <p className="text-secondary mt-2 text-[14px]">{description}</p>
+            <p className="text-secondary mt-2 line-clamp-5 text-[14px]" title={description}>{description}</p>
           </div>
-          <div className="mt-4 flex flex-wrap gap-2">
+          <div className="mt-auto flex flex-wrap gap-2 pt-4">
             {tags.map((tag) => (
               <p key={tag.name} className={`text-[14px] ${tag.color}`}>
                 #{tag.name}
